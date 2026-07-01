@@ -1,0 +1,8 @@
+# Ignora a pasta da Versão 2 (V2), pois ela é um repositório independente do GitHub
+V2/
+
+# Rascunhos e scripts auxiliares
+scratch/
+generate_site.py
+generate_site_v2.py
+setup_v2.py
